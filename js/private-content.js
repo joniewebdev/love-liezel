@@ -7,7 +7,7 @@
   const error = $('#gate-error'), submit = $('#gate-submit'), lock = $('#lock-again');
   const TOKEN_KEY = 'liezel_private_session';
   let token = '';
-  const text = (selector, value) => { const el = $(selector); if (el && typeof value === 'string') el.textContent = value; };
+  const text = (selector, value) => { const el = $(selector); if (el && typeof value === 'string') el.innerHTML = value; };
   const setList = (selector, values, childSelector) => {
     if (!Array.isArray(values)) return;
     document.querySelectorAll(selector).forEach((el, i) => { if (typeof values[i] === 'string') { const child = childSelector ? $(childSelector, el) : el; if (child) child.textContent = values[i]; } });
